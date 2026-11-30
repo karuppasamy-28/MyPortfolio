@@ -1,0 +1,268 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+   font-family: Arial, Helvetica, sans-serif;
+}
+.navbar{
+    padding: 12px 0;
+}
+.navbar-brand{
+    font-size: 24px;
+    color:blue;
+}
+.hero-section{
+    min-height: 100vh;
+    padding: 10px;
+    background:
+        linear-gradient(
+            135deg,
+            #08111f,
+            #101a33,
+            #050914
+        );
+    color: white;
+}
+.hero-small-text {
+    color: #60a5fa;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+.hero-section h1 {
+    font-size: 60px;
+    font-weight: 700;
+}
+.hero-section h3 {
+    color: #b7c4da;
+    margin-bottom: 20px;
+}
+.hero-description {
+    color: #cbd5e1;
+    max-width: 600px;
+    line-height: 1.7;
+}
+.hero-buttons {
+    margin-top: 25px;
+}
+.social-icons{
+    margin-bottom: 15px;
+}
+
+.profile-container img{
+    margin-top: 20px;
+    margin-left:30px;
+    width: 350px;
+    height: 350px;
+    border-radius: 70%;
+
+}
+.social-icons a {
+    color: white;
+    font-size: 25px;
+    margin-right: 18px;
+    transition: 0.3s;
+}
+.social-icons a:hover {
+    color: #3b82f6;
+}
+
+
+
+
+.about-section{
+    background-color: #f8fafc;
+}
+.heading p{
+    color: #3b82f6;
+    font-weight: bold;
+    margin-bottom: 5px;
+
+}
+.heading h2{
+    font-size: 38px;
+    font-weight: 700;
+    color: #0f172a;
+
+}
+.heading h2::after{
+    content: "";
+    display: block;
+    width: 40px;
+    height: 4px;
+    background-color: #3b82f6;
+    margin: 10px auto 0;
+    border-radius: 10px;
+
+}
+.about-section h3 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #0f172a;
+}
+.about-text {
+    color: #64748b;
+    line-height: 1.4;
+}
+.about-info {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+.about-info p {
+    color: #475569;
+}
+.about-info i {
+    color: #3b82f6;
+    margin-right: 8px;
+}
+.about-info strong {
+    color: #0f172a;
+}
+
+
+
+
+.skills-section {
+    background-color: #f1f7ff;
+}
+.skill-card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 18px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 1px 1px 3px grey;
+    transition: 0.3s;
+}
+.skill-card:hover {
+    transform: translateY(-10px);
+
+}
+.skill-icon {
+    width: 100px;
+    height: 50px;
+    margin: 0 auto 20px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+}
+.skill-card h5 {
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+.progress-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.progress {
+    flex: 1;
+    height: 10px;
+}
+.progress-bar {
+    background-color:orange;
+}
+
+
+.html-icon {
+    background-color: #fff1ed;
+    color: #e34f26;
+}
+.css-icon {
+    background-color: #eff6ff;
+    color: #1572b6;
+}
+.bootstrap-icon {
+    background-color: #f5f3ff;
+    color: #7952b3;
+}
+
+.java-icon {
+    background-color: #fff7ed;
+    color: #e76f00;
+}
+
+.javascript-icon {
+    background-color: #fefce8;
+    color: #d6b600;
+}
+
+.mysql-icon {
+    background-color: #eff6ff;
+    color: #00758f;
+}
+
+.spring-icon {
+    background-color: #f0fdf4;
+    color: #22c55e;
+}
+
+
+
+
+.projects-section {
+    background-color: #ffffff;
+}
+.project-card {
+    background-color: white;
+    border-radius: 18px;
+    overflow: hidden;
+    height: 100%;
+    box-shadow: 1px 1px 5px #d1d5db;
+    transition: 0.3s;
+}
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 1px 10px 25px rgba(0, 0, 0, 0.12);
+}
+.project-image {
+    height: 180px;
+    background-color: #eff6ff;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 70px;
+    color: #3b82f6;
+}
+.project-content {
+    padding: 25px;
+}
+.project-content h4 {
+    color: #0f172a;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.project-content p {
+    color: #64748b;
+    line-height: 1.7;
+}
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 15px;
+}
+.project-tech span {
+    background-color: #eff6ff;
+    color: #2563eb;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+.project-content .btn {
+    
+    margin: 20px auto 0;
+}
